@@ -1005,7 +1005,7 @@
     {
       "name": "screen_securities",
       "title": "Screen stocks, ETFs and funds by performance and risk",
-      "description": "Use this when the user wants a ranked list of US stocks, ETFs or closed-end funds by a performance, risk or dividend yield metric, optionally within a sector or fund category (e.g. \"lowest volatility dividend ETFs\", \"highest yielding bond ETFs\", \"highest Sharpe tech stocks this year\", \"municipal bond closed-end funds with the smallest drawdown\"). Covers about 2,900 US-listed stocks, about 1,700 US ETFs and about 200 closed-end funds, end-of-day. Not for fundamentals (P/E, revenue), news or buy recommendations.",
+      "description": "Use this when the user wants a ranked list of US stocks, ETFs or closed-end funds by a performance, risk or dividend yield metric, optionally within a sector or fund category (e.g. \"lowest volatility dividend ETFs\", \"highest yielding bond ETFs\", \"highest Sharpe tech stocks this year\", \"municipal bond closed-end funds with the smallest drawdown\"). Covers about 3,300 US-listed stocks, about 1,700 US ETFs and about 200 closed-end funds, end-of-day. Not for fundamentals (P/E, revenue), news or buy recommendations.",
       "inputSchema": {
         "type": "object",
         "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -2012,5 +2012,5 @@
       }
     }
   ],
-  "version": "1.1.3"
+  "version": "1.1.4"
 }
