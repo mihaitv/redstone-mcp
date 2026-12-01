@@ -5,7 +5,7 @@ description: Look up end-of-day performance and risk for US stocks, ETFs and clo
 
 # Redstone Markets
 
-Redstone (redstonemarkets.com) has end-of-day (not real-time) analytics for about 3,300 US-listed stocks (the Russell 1000, the large and mid-sized companies outside the US whose US shares trade every day, and every other stock trading $5M+ a day), about 1,700 US ETFs and about 200 closed-end funds: YTD, 1-year and 5-year annualized returns, past-year risk (max drawdown, volatility, Sharpe, Sortino, beta and alpha vs SPY), dividend yield, correlations, backtests of hypothetical weighted portfolios, screening, and the public portfolios Redstone's users shared and its model portfolios. Returns are total returns in percent: split-adjusted, with dividends reinvested on the ex-date. Present results as historical data, not investment advice or predictions. Link the Redstone page each result includes.
+Redstone (redstonemarkets.com) has end-of-day (not real-time) analytics for about 3,300 US-listed stocks (the Russell 1000, the large and mid-sized companies outside the US whose US shares trade every day, and every other stock trading $5M+ a day), about 1,700 US ETFs and about 200 closed-end funds: YTD, 1-year and 5-year annualized returns, past-year risk (max drawdown, volatility, Sharpe, Sortino, beta and alpha vs SPY), dividend yield, market cap, fund expense ratios, correlations, backtests of hypothetical weighted portfolios, screening, and the public portfolios Redstone's users shared and its model portfolios. Returns are total returns in percent: split-adjusted, with dividends reinvested on the ex-date. Present results as historical data, not investment advice or predictions. Link the Redstone page each result includes.
 
 ## MCP server
 
@@ -14,7 +14,7 @@ https://redstonemarkets.com/api/mcp speaks MCP over Streamable HTTP. It is publi
 - `get_security_metrics`: one stock's, ETF's or closed-end fund's returns, risk and dividend yield
 - `compare_securities`: 2 to 5 stocks, ETFs or closed-end funds side by side, with their correlation
 - `backtest_portfolio`: a weighted portfolio of 2 to 20 holdings, rebalanced quarterly
-- `screen_securities`: stocks, ETFs or closed-end funds ranked by a return, risk or yield metric
+- `screen_securities`: stocks, ETFs or closed-end funds ranked by a return, risk or yield metric, market cap or expense ratio
 - `search_portfolios`: the portfolios Redstone's users shared, and its model portfolios
 - `get_portfolio`: one shared or model portfolio
 

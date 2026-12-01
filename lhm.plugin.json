@@ -179,6 +179,20 @@
                   "null"
                 ]
               },
+              "marketCapBillions": {
+                "description": "Market value in billions of USD as Redstone prints it ($35.7B is 35.7, $812M is 0.812): the shares of every class for a company, the fund's own shares for an ETF (its fund size), the shares in its filings for a closed-end fund, times the latest close. null when unknown, as for most over-the-counter foreign listings and many leveraged ETFs, and a screen filtered on it leaves those out: say so when that could drop what the user means",
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "expenseRatioPct": {
+                "description": "A fund's annual expense ratio in percent, net of any waiver, from its prospectus (ETFs) or its latest annual report (closed-end funds); null for stocks and funds not read",
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
               "url": {
                 "type": "string",
                 "description": "Redstone page for this security"
@@ -202,6 +216,8 @@
               "type",
               "sector",
               "price",
+              "marketCapBillions",
+              "expenseRatioPct",
               "url"
             ],
             "additionalProperties": false
@@ -401,6 +417,20 @@
                     "null"
                   ]
                 },
+                "marketCapBillions": {
+                  "description": "Market value in billions of USD as Redstone prints it ($35.7B is 35.7, $812M is 0.812): the shares of every class for a company, the fund's own shares for an ETF (its fund size), the shares in its filings for a closed-end fund, times the latest close. null when unknown, as for most over-the-counter foreign listings and many leveraged ETFs, and a screen filtered on it leaves those out: say so when that could drop what the user means",
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "expenseRatioPct": {
+                  "description": "A fund's annual expense ratio in percent, net of any waiver, from its prospectus (ETFs) or its latest annual report (closed-end funds); null for stocks and funds not read",
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
                 "url": {
                   "type": "string",
                   "description": "Redstone page for this security"
@@ -424,6 +454,8 @@
                 "type",
                 "sector",
                 "price",
+                "marketCapBillions",
+                "expenseRatioPct",
                 "url"
               ],
               "additionalProperties": false
@@ -763,6 +795,20 @@
                     "null"
                   ]
                 },
+                "marketCapBillions": {
+                  "description": "Market value in billions of USD as Redstone prints it ($35.7B is 35.7, $812M is 0.812): the shares of every class for a company, the fund's own shares for an ETF (its fund size), the shares in its filings for a closed-end fund, times the latest close. null when unknown, as for most over-the-counter foreign listings and many leveraged ETFs, and a screen filtered on it leaves those out: say so when that could drop what the user means",
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "expenseRatioPct": {
+                  "description": "A fund's annual expense ratio in percent, net of any waiver, from its prospectus (ETFs) or its latest annual report (closed-end funds); null for stocks and funds not read",
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
                 "url": {
                   "type": "string",
                   "description": "Redstone page for this security"
@@ -792,6 +838,8 @@
                 "type",
                 "sector",
                 "price",
+                "marketCapBillions",
+                "expenseRatioPct",
                 "url",
                 "weightPct"
               ],
@@ -910,6 +958,20 @@
                       "null"
                     ]
                   },
+                  "marketCapBillions": {
+                    "description": "Market value in billions of USD as Redstone prints it ($35.7B is 35.7, $812M is 0.812): the shares of every class for a company, the fund's own shares for an ETF (its fund size), the shares in its filings for a closed-end fund, times the latest close. null when unknown, as for most over-the-counter foreign listings and many leveraged ETFs, and a screen filtered on it leaves those out: say so when that could drop what the user means",
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "expenseRatioPct": {
+                    "description": "A fund's annual expense ratio in percent, net of any waiver, from its prospectus (ETFs) or its latest annual report (closed-end funds); null for stocks and funds not read",
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
                   "url": {
                     "type": "string",
                     "description": "Redstone page for this security"
@@ -933,6 +995,8 @@
                   "type",
                   "sector",
                   "price",
+                  "marketCapBillions",
+                  "expenseRatioPct",
                   "url"
                 ],
                 "additionalProperties": false
@@ -1004,8 +1068,8 @@
     },
     {
       "name": "screen_securities",
-      "title": "Screen stocks, ETFs and funds by performance and risk",
-      "description": "Use this when the user wants a ranked list of US stocks, ETFs or closed-end funds by a performance, risk or dividend yield metric, optionally within a sector or fund category (e.g. \"lowest volatility dividend ETFs\", \"highest yielding bond ETFs\", \"highest Sharpe tech stocks this year\", \"municipal bond closed-end funds with the smallest drawdown\"). Covers about 3,300 US-listed stocks, about 1,700 US ETFs and about 200 closed-end funds, end-of-day. Not for fundamentals (P/E, revenue), news or buy recommendations.",
+      "title": "Screen stocks, ETFs and funds by performance, risk, size and cost",
+      "description": "Use this when the user wants a ranked list of US stocks, ETFs or closed-end funds by a performance, risk, dividend yield, size (market cap, or an ETF's fund size) or cost (expense ratio) metric, optionally within a sector or fund category (e.g. \"lowest volatility dividend ETFs\", \"highest yielding bond ETFs\", \"highest Sharpe tech stocks this year\", \"health care stocks worth over $5 billion that beat the S&P 500 over five years\", \"dividend ETFs with the lowest expense ratios\", \"municipal bond closed-end funds with the smallest drawdown\"). Covers about 3,300 US-listed stocks, about 1,700 US ETFs and about 200 closed-end funds, end-of-day. Not for fundamentals (P/E, revenue), analyst ratings, news or buy recommendations.",
       "inputSchema": {
         "type": "object",
         "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -1041,7 +1105,9 @@
               "beta1y",
               "alpha1yPct",
               "volatility1yPct",
-              "dividendYieldPct"
+              "dividendYieldPct",
+              "marketCapBillions",
+              "expenseRatioPct"
             ]
           },
           "order": {
@@ -1053,7 +1119,7 @@
             ]
           },
           "filters": {
-            "description": "Optional bounds in each metric's own units, e.g. {metric: 'beta1y', max: 1}. maxDrawdown1yPct is negative, so a drawdown smaller than 20% is {metric: 'maxDrawdown1yPct', min: -20}",
+            "description": "Optional bounds in each metric's own units, e.g. {metric: 'beta1y', max: 1}. maxDrawdown1yPct is negative, so a drawdown smaller than 20% is {metric: 'maxDrawdown1yPct', min: -20}. marketCapBillions is in billions of USD, so over $5 billion is {metric: 'marketCapBillions', min: 5}; expenseRatioPct is in percent, so under 0.1% is {metric: 'expenseRatioPct', max: 0.1}",
             "maxItems": 5,
             "type": "array",
             "items": {
@@ -1072,7 +1138,9 @@
                     "beta1y",
                     "alpha1yPct",
                     "volatility1yPct",
-                    "dividendYieldPct"
+                    "dividendYieldPct",
+                    "marketCapBillions",
+                    "expenseRatioPct"
                   ]
                 },
                 "min": {
@@ -1231,6 +1299,20 @@
                     "null"
                   ]
                 },
+                "marketCapBillions": {
+                  "description": "Market value in billions of USD as Redstone prints it ($35.7B is 35.7, $812M is 0.812): the shares of every class for a company, the fund's own shares for an ETF (its fund size), the shares in its filings for a closed-end fund, times the latest close. null when unknown, as for most over-the-counter foreign listings and many leveraged ETFs, and a screen filtered on it leaves those out: say so when that could drop what the user means",
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "expenseRatioPct": {
+                  "description": "A fund's annual expense ratio in percent, net of any waiver, from its prospectus (ETFs) or its latest annual report (closed-end funds); null for stocks and funds not read",
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
                 "url": {
                   "type": "string",
                   "description": "Redstone page for this security"
@@ -1254,6 +1336,8 @@
                 "type",
                 "sector",
                 "price",
+                "marketCapBillions",
+                "expenseRatioPct",
                 "url"
               ],
               "additionalProperties": false
@@ -1816,6 +1900,20 @@
                     "null"
                   ]
                 },
+                "marketCapBillions": {
+                  "description": "Market value in billions of USD as Redstone prints it ($35.7B is 35.7, $812M is 0.812): the shares of every class for a company, the fund's own shares for an ETF (its fund size), the shares in its filings for a closed-end fund, times the latest close. null when unknown, as for most over-the-counter foreign listings and many leveraged ETFs, and a screen filtered on it leaves those out: say so when that could drop what the user means",
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "expenseRatioPct": {
+                  "description": "A fund's annual expense ratio in percent, net of any waiver, from its prospectus (ETFs) or its latest annual report (closed-end funds); null for stocks and funds not read",
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
                 "url": {
                   "type": "string",
                   "description": "Redstone page for this security"
@@ -1845,6 +1943,8 @@
                 "type",
                 "sector",
                 "price",
+                "marketCapBillions",
+                "expenseRatioPct",
                 "url",
                 "weightPct"
               ],
@@ -1964,6 +2064,20 @@
                       "null"
                     ]
                   },
+                  "marketCapBillions": {
+                    "description": "Market value in billions of USD as Redstone prints it ($35.7B is 35.7, $812M is 0.812): the shares of every class for a company, the fund's own shares for an ETF (its fund size), the shares in its filings for a closed-end fund, times the latest close. null when unknown, as for most over-the-counter foreign listings and many leveraged ETFs, and a screen filtered on it leaves those out: say so when that could drop what the user means",
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "expenseRatioPct": {
+                    "description": "A fund's annual expense ratio in percent, net of any waiver, from its prospectus (ETFs) or its latest annual report (closed-end funds); null for stocks and funds not read",
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
                   "url": {
                     "type": "string",
                     "description": "Redstone page for this security"
@@ -1987,6 +2101,8 @@
                   "type",
                   "sector",
                   "price",
+                  "marketCapBillions",
+                  "expenseRatioPct",
                   "url"
                 ],
                 "additionalProperties": false
@@ -2012,5 +2128,5 @@
       }
     }
   ],
-  "version": "1.1.4"
+  "version": "1.1.5"
 }

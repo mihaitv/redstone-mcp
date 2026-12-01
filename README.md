@@ -72,7 +72,7 @@ A client that only runs local (stdio) servers can reach it through [`mcp-remote`
 | `get_security_metrics` | One stock, ETF or closed-end fund: YTD, 1-year and 5-year annualized returns, max drawdown, volatility, Sharpe, Sortino, beta, alpha and dividend yield, with a 1-year and 5-year chart. |
 | `compare_securities` | 2 to 5 stocks, ETFs or closed-end funds side by side: returns, drawdown, volatility, Sharpe, beta, dividend yield and how correlated they are, on one chart. |
 | `backtest_portfolio` | A weighted portfolio of 2 to 20 stocks, ETFs or closed-end funds, rebalanced quarterly: returns over YTD, 1 and 5 years, max drawdown, volatility, Sharpe, beta, dividend yield and the correlation between holdings, charted against SPY, with a link that opens it on Redstone. |
-| `screen_securities` | Stocks, ETFs or closed-end funds ranked by a return, risk or dividend yield metric, optionally within a sector or fund category and within bounds on other metrics. |
+| `screen_securities` | Stocks, ETFs or closed-end funds ranked by a return, risk or dividend yield metric, market cap (an ETF's fund size) or expense ratio, optionally within a sector or fund category and within bounds on other metrics. |
 | `search_portfolios` | The portfolios Redstone's users built and shared, and Redstone's model portfolios, found by what they hold, their name, or their returns, drawdown, Sharpe and yield. |
 | `get_portfolio` | One shared or model portfolio: its holdings with each one's figures, and its returns and risk, charted against SPY. |
 
