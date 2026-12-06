@@ -1119,7 +1119,7 @@
             ]
           },
           "filters": {
-            "description": "Optional bounds in each metric's own units, e.g. {metric: 'beta1y', max: 1}. maxDrawdown1yPct is negative, so a drawdown smaller than 20% is {metric: 'maxDrawdown1yPct', min: -20}. marketCapBillions is in billions of USD, so over $5 billion is {metric: 'marketCapBillions', min: 5}; expenseRatioPct is in percent, so under 0.1% is {metric: 'expenseRatioPct', max: 0.1}",
+            "description": "Optional bounds in each metric's own units, e.g. {metric: 'beta1y', max: 1}. maxDrawdown1yPct is negative, so a drawdown smaller than 20% is {metric: 'maxDrawdown1yPct', min: -20}. marketCapBillions is in billions of USD, so over $5 billion is {metric: 'marketCapBillions', min: 5}; expenseRatioPct is in percent, so under 0.1% is {metric: 'expenseRatioPct', max: 0.1}. Set only the bounds the user asked for, none of your own (such as a size floor), and name each one in your answer",
             "maxItems": 5,
             "type": "array",
             "items": {
@@ -2128,5 +2128,5 @@
       }
     }
   ],
-  "version": "1.1.5"
+  "version": "1.1.6"
 }
