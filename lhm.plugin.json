@@ -1092,7 +1092,7 @@
           },
           "sortBy": {
             "default": "return1yPct",
-            "description": "Metric to rank by. For lowest risk, sort volatility1yPct ascending, maxDrawdown1yPct descending (closest to 0) or beta1y ascending",
+            "description": "Metric to rank by. For lowest risk, sort volatility1yPct ascending, maxDrawdown1yPct descending (closest to 0) or beta1y ascending. The results are the first of all matches by this metric alone, so to call one the highest or lowest by another metric, screen again sorted by that metric",
             "type": "string",
             "enum": [
               "return1dPct",
@@ -2128,5 +2128,5 @@
       }
     }
   ],
-  "version": "1.1.6"
+  "version": "1.1.7"
 }
