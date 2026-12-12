@@ -2,7 +2,7 @@
 
 Performance, risk, comparisons, backtests and screening for US stocks, ETFs and closed-end funds, with charts.
 
-[Redstone Markets](https://redstonemarkets.com) has free return and risk analytics for about 3,400 US-listed stocks, 1,800 US ETFs and 200 closed-end funds. Its MCP server gives AI assistants the same figures: a ticker's returns and risk, side-by-side comparisons, portfolio backtests, screens, and the portfolios people have shared on Redstone.
+[Redstone Markets](https://redstonemarkets.com) has free return and risk analytics for about 3,300 US-listed stocks, 1,800 US ETFs and 200 closed-end funds. Its MCP server gives AI assistants the same figures: a ticker's returns and risk, side-by-side comparisons, portfolio backtests, screens, and the portfolios people have shared on Redstone.
 
 The server runs at redstonemarkets.com, so there is nothing to install or host. This repository holds its docs, its connection config and the Redstone agent skill.
 
