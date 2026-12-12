@@ -1069,7 +1069,7 @@
     {
       "name": "screen_securities",
       "title": "Screen stocks, ETFs and funds by performance, risk, size and cost",
-      "description": "Use this when the user wants a ranked list of US stocks, ETFs or closed-end funds by a performance, risk, dividend yield, size (market cap, or an ETF's fund size) or cost (expense ratio) metric, optionally within a sector or fund category (e.g. \"lowest volatility dividend ETFs\", \"highest yielding bond ETFs\", \"highest Sharpe tech stocks this year\", \"health care stocks worth over $5 billion that beat the S&P 500 over five years\", \"dividend ETFs with the lowest expense ratios\", \"municipal bond closed-end funds with the smallest drawdown\"). Covers about 3,300 US-listed stocks, about 1,700 US ETFs and about 200 closed-end funds, end-of-day. Not for fundamentals (P/E, revenue), analyst ratings, news or buy recommendations.",
+      "description": "Use this when the user wants a ranked list of US stocks, ETFs or closed-end funds by a performance, risk, dividend yield, size (market cap, or an ETF's fund size) or cost (expense ratio) metric, optionally within a sector or fund category (e.g. \"lowest volatility dividend ETFs\", \"highest yielding bond ETFs\", \"highest Sharpe tech stocks this year\", \"health care stocks worth over $5 billion that beat the S&P 500 over five years\", \"dividend ETFs with the lowest expense ratios\", \"municipal bond closed-end funds with the smallest drawdown\"). Covers about 3,400 US-listed stocks, about 1,800 US ETFs and about 200 closed-end funds, end-of-day. Not for fundamentals (P/E, revenue), analyst ratings, news or buy recommendations.",
       "inputSchema": {
         "type": "object",
         "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -2128,5 +2128,5 @@
       }
     }
   ],
-  "version": "1.1.7"
+  "version": "1.1.8"
 }
